@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AXIOM® · Creative Marketing Agency</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        sage: '#C2CABB',
+                        'sage-light': '#D4DCD0',
+                        'sage-dark': '#A8B5A0',
+                        dark: '#10120F',
+                        'dark-light': '#1a1c18',
+                        cream: '#F5F5F0',
+                    },
+                    fontFamily: {
+                        display: ['Syne', 'sans-serif'],
+                        body: ['Inter', 'sans-serif'],
+                    },
+                    transitionTimingFunction: {
+                        'expo': 'cubic-bezier(0.19, 1, 0.22, 1)',
+                    },
+                    keyframes: {
+                        loaderSlide: {
+                            'to': { transform: 'translateY(0)' }
+                        },
+                        loaderProgress: {
+                            'to': { width: '100%' }
+                        },
+                        slideUp: {
+                            'to': { transform: 'translateY(0)' }
+                        },
+                        marquee: {
+                            '0%': { transform: 'translateX(0)' },
+                            '100%': { transform: 'translateX(-50%)' }
+                        },
+                        scrollLine: {
+                            '0%, 100%': { transform: 'scaleY(1)', opacity: '1' },
+                            '50%': { transform: 'scaleY(0.5)', opacity: '0.5' }
+                        }
+                    },
+                    animation: {
+                        'loader-slide': 'loaderSlide 0.8s cubic-bezier(0.19, 1, 0.22, 1) forwards',
+                        'loader-progress': 'loaderProgress 2s cubic-bezier(0.19, 1, 0.22, 1) forwards',
+                        'slide-up': 'slideUp 1s cubic-bezier(0.19, 1, 0.22, 1) forwards',
+                        'marquee': 'marquee 40s linear infinite',
+                        'scroll-line': 'scrollLine 2s ease-in-out infinite',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #10120F;
+            color: #C2CABB;
+            cursor: none; /* Hide default cursor */
+        }
+        ::selection {
+            background: #C2CABB;
+            color: #10120F;
+        }
+        /* Hide scrollbar for cleaner look */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #10120F;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #333;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #555;
+        }
+        
+        @media (max-width: 768px) {
+            body {
+                cursor: auto;
+            }
+        }
+        
+        .text-outline {
+            -webkit-text-stroke: 1px #C2CABB;
+            color: transparent;
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body>
+    <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
